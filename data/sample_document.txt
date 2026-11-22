@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation (RAG) combines a retriever with a language model.
+The retriever finds relevant passages from an external knowledge source, and the
+model uses those passages as context to produce a grounded answer.
+
+A typical RAG pipeline has four stages. First, documents are loaded from files,
+web pages or databases. Second, the documents are split into smaller chunks so
+that each chunk fits comfortably into a model context window. Third, each chunk
+is converted into an embedding vector and stored in a vector database. Finally,
+at query time the question is embedded, the most similar chunks are retrieved,
+and they are passed to the model together with the question.
+
+Chunk size and overlap strongly affect answer quality. Chunks that are too small
+lose context, while chunks that are too large dilute the signal and increase cost.
