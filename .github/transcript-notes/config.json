@@ -1,0 +1,8 @@
+{
+  "hooks": {},
+  "user_name": "Gourav",
+  "input_folder": "data/transcripts",
+  "output_folder": "docs/notes",
+  "allowed_write_extensions": [".md"],
+  "protected_write_folders": [".git", ".github", ".venv", ".vscode"]
+}

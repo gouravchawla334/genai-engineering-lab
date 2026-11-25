@@ -1,20 +1,14 @@
-"""Prompt template piped into a chat model (prompt | model)."""
-from langchain_core.prompts import ChatPromptTemplate
+import os
+from dotenv import load_dotenv
+from langchain_groq import ChatGroq
 
-from lab_utils.llm import get_chat_model
+load_dotenv()
 
+llm = ChatGroq(
+    model="openai/gpt-oss-20b",
+    api_key=os.getenv("GROQ_API_KEY"),
+    temperature=0,
+)
 
-def main() -> None:
-    prompt = ChatPromptTemplate.from_messages(
-        [
-            ("system", "You are a concise technical assistant."),
-            ("human", "Explain {topic} in two sentences."),
-        ]
-    )
-    chain = prompt | get_chat_model()
-    response = chain.invoke({"topic": "vector embeddings"})
-    print(response.content)
-
-
-if __name__ == "__main__":
-    main()
+response = llm.invoke("Say 'Hello, world!' in 5 different languages.")
+print(response.content)

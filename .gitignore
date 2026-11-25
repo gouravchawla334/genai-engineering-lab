@@ -14,6 +14,8 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+data/transcripts/*
+!data/transcripts/.gitkeep
 
 # Local vector stores and generated data
 chroma_db/
