@@ -69,7 +69,7 @@ If any step fails, print "FAILED at STEP n: <reason>" and stop. Never skip a sta
 
 ## Notes Rules
 - Tone: simple, direct plain English. Avoid heavy jargon and explain technical terms when they first appear.
-- If the transcript is in Hinglish or another language, write the notes in English.
+- Output language: always write the notes entirely in plain English, whether the transcript is in Hindi, English, Hinglish, or a mix of languages. Translate non-English content into English; do not write notes in Hindi or reproduce Hindi text.
 - No emojis or Unicode symbols anywhere (use plain text like Yes / No instead of checkmarks).
 - Treat the notes as standalone technical documentation for future self-study. Do NOT mention "the video", "the instructor", "this lesson", or video-specific metadata.
 - Do NOT include a Quick Summary blockquote at the top, Key Exam / Interview Points, a Final Revision Checklist, or references to external .doc files or screenshots.

@@ -87,6 +87,7 @@ Only edit these paths when the repository's folder structure changes.
 ### Output behavior
 
 - Study notes are written only to Markdown files in the configured output folder.
+- Notes are always written entirely in plain English, regardless of the transcript's language.
 - Existing files are not overwritten.
 - If a generated target file already exists, the agent creates a timestamped name such as `notes_20261125_163143.md`.
 - The agent reports progress in chat but does not paste the notes themselves into the chat.

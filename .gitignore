@@ -23,3 +23,6 @@ chroma_db/
 *.db
 data/raw/
 data/generated/
+
+# logs
+*.log
