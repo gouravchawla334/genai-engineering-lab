@@ -4,7 +4,9 @@ from datetime import datetime
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-cfg = json.loads((HERE / "paths.json").read_text(encoding="utf-8"))
+ROOT = HERE.parents[2]
+cfg_path = ROOT / ".github" / "transcript-notes" / "config.json"
+cfg = json.loads(cfg_path.read_text(encoding="utf-8")) if cfg_path.exists() else {}
 
 now = datetime.now()
 hour = now.hour
